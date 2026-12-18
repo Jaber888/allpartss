@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 224" role="img" aria-labelledby="title desc">
+  <title id="title">A/C Parts Finder</title>
+  <desc id="desc">A teal air-conditioning snowflake with a gold search lens beside the A/C Parts Finder wordmark.</desc>
+  <g transform="translate(20 20)">
+    <rect width="184" height="184" rx="46" fill="#0f5c63"/>
+    <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8">
+      <path d="M92 38v108M45 65l94 54M139 65 45 119"/>
+      <path d="m78 50 14 12 14-12M78 134l14-12 14 12"/>
+      <path d="m48 79 18 3 3-18M137 140l-18-3-3 18"/>
+      <path d="m136 79-18 3-3-18M47 140l18-3 3 18"/>
+    </g>
+    <circle cx="139" cy="139" r="20" fill="#0f5c63" stroke="#e3a008" stroke-width="8"/>
+    <path d="m153 153 15 15" fill="none" stroke="#e3a008" stroke-linecap="round" stroke-width="9"/>
+    <circle cx="139" cy="139" r="5" fill="#e3a008"/>
+  </g>
+  <g font-family="Barlow, Arial, sans-serif">
+    <text x="242" y="108" fill="#14282b" font-size="72" font-weight="700" letter-spacing="-2">A/C Parts</text>
+    <text x="244" y="164" fill="#0f5c63" font-size="35" font-weight="700" letter-spacing="9">FINDER</text>
+    <path d="M244 184h112" stroke="#e3a008" stroke-linecap="round" stroke-width="7"/>
+  </g>
+</svg>
